@@ -1,8 +1,6 @@
 # Web Academy 🌐
 
-##
-
-![Web Academy Preview](images/img1.png)
+![Web Academy Preview](images/img1.jpg)
 
 
 مشروع تعليمي بسيط باستخدام **HTML5** و **CSS3**، هدفه عرض أهم عناصر HTML
